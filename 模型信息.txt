@@ -1,0 +1,4 @@
+xiaomi
+
+api key：tp-sfo5nc1o9bzjd4vd6h4lis93mjekqdhayt5w6siravc7wtc9
+base url：https://token-plan-sgp.xiaomimimo.com/v1
